@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/MantooriSrivally/Project_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/MantooriSrivally/Project_DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/MantooriSrivally/Project_DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/MantooriSrivally/Project_DSA/tree/master/0053-maximum-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/MantooriSrivally/Project_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/MantooriSrivally/Project_DSA/tree/master/0238-product-of-array-except-self) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MantooriSrivally/Project_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/MantooriSrivally/Project_DSA/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/MantooriSrivally/Project_DSA/tree/master/0125-valid-palindrome) |
 ## Binary Search
 |  |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/MantooriSrivally/Project_DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/MantooriSrivally/Project_DSA/tree/master/0049-group-anagrams) |
 ## Greedy
 |  |
 | ------- |
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MantooriSrivally/Project_DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/MantooriSrivally/Project_DSA/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
