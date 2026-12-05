@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0175-combine-two-tables](https://github.com/MantooriSrivally/Project_DSA/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/MantooriSrivally/Project_DSA/tree/master/0176-second-highest-salary) |
+| [1321-restaurant-growth](https://github.com/MantooriSrivally/Project_DSA/tree/master/1321-restaurant-growth) |
 ## Two Pointers
 |  |
 | ------- |
