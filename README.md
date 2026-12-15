@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/MantooriSrivally/Project_DSA/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/MantooriSrivally/Project_DSA/tree/master/0176-second-highest-salary) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/MantooriSrivally/Project_DSA/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1141-user-activity-for-the-past-30-days-i](https://github.com/MantooriSrivally/Project_DSA/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1321-restaurant-growth](https://github.com/MantooriSrivally/Project_DSA/tree/master/1321-restaurant-growth) |
 | [1484-group-sold-products-by-the-date](https://github.com/MantooriSrivally/Project_DSA/tree/master/1484-group-sold-products-by-the-date) |
 ## Two Pointers
