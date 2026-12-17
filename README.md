@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/MantooriSrivally/Project_DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/MantooriSrivally/Project_DSA/tree/master/0070-climbing-stairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/MantooriSrivally/Project_DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/MantooriSrivally/Project_DSA/tree/master/0070-climbing-stairs) |
 ## Newton's Method
 |  |
 | ------- |
@@ -87,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/MantooriSrivally/Project_DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/MantooriSrivally/Project_DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
